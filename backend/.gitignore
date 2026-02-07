@@ -1,0 +1,25 @@
+# Security keys — NEVER commit these files
+.encryption_key
+.jwt_secret
+
+# Database
+*.db
+*.db-journal
+*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Environment
+.env
+
+# Logs
+logs/
+
+# IDE
+.idea/
+.vscode/

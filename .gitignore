@@ -1,0 +1,49 @@
+# ===== Dependencies =====
+frontend/node_modules/
+backend/.venv/
+backend/venv/
+
+# ===== Build output =====
+frontend/dist/
+
+# ===== Database & Secrets (CRITICAL - never commit) =====
+backend/*.db
+backend/*.db-journal
+backend/*.db-wal
+backend/*.db-shm
+backend/.encryption_key
+backend/.jwt_secret
+backend/.env
+
+# ===== Compiled binary =====
+backend/static/cluster-agent
+
+# ===== Python cache =====
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+*.egg-info/
+
+# ===== Go build =====
+agent/cluster-agent
+agent/cluster-agent.exe
+
+# ===== Test & Coverage =====
+backend/.pytest_cache/
+backend/htmlcov/
+backend/.coverage
+frontend/coverage/
+
+# ===== IDE =====
+.idea/
+.vscode/
+.cursor/
+
+# ===== Logs =====
+backend/logs/
+*.log
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini

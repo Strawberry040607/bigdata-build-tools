@@ -1,0 +1,44 @@
+# Dependencies
+frontend/node_modules/
+backend/.venv/
+backend/venv/
+
+# Build output
+frontend/dist/
+
+# Database & secrets
+backend/*.db
+backend/*.db-journal
+backend/*.db-wal
+backend/*.db-shm
+backend/.encryption_key
+backend/.jwt_secret
+backend/.env
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+
+# Logs
+backend/logs/
+
+# Test cache
+backend/.pytest_cache/
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Docs
+README.md

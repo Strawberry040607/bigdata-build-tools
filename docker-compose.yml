@@ -1,0 +1,15 @@
+services:
+  deployer:
+    build: .
+    container_name: cluster-deployer
+    ports:
+      - "8000:8000"
+    volumes:
+      - deployer_data:/data
+    environment:
+      - DATABASE_URL=sqlite+aiosqlite:////data/deployer.db
+      - DATA_DIR=/data
+    restart: unless-stopped
+
+volumes:
+  deployer_data:

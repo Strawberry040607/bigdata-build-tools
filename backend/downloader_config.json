@@ -1,0 +1,5 @@
+{
+  "preferred": "aria2c",
+  "auto_install": true,
+  "deploy_user": "root"
+}
